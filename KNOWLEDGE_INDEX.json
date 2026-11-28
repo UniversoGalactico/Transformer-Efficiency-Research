@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "project": "TER",
+  "status": "candidate; development temporarily paused",
+  "registries": [
+    "CLAIMS_REGISTRY.json",
+    "EXPERIMENT_REGISTRY.json",
+    "NEGATIVE_RESULTS.json"
+  ],
+  "documents": [
+    "research/AG01/README.md",
+    "research/AG02/README.md",
+    "research/AG03/README.md",
+    "research/AG04/README.md",
+    "research/AG05/README.md",
+    "research/AG06/README.md",
+    "research/AG07/README.md",
+    "research/AG08/README.md",
+    "research/AG09/README.md",
+    "research/AG10/README.md",
+    "docs/REPRODUCIBILITY.md",
+    "docs/SECOND_AUDIT.md",
+    "results/historical_crosscheck.json",
+    "results/round2_audit.json",
+    "docs/PUBLIC_REFERENCE_CHECKS.md",
+    "results/public_reference_checks.json"
+  ],
+  "evidence_policy": "Historical evidence is private until file-level clearance. Null means unknown/withheld, not zero.",
+  "claim_ids": [
+    "TER-AG01-C001",
+    "TER-AG02-C001",
+    "TER-AG03-C001",
+    "TER-AG04-C001",
+    "TER-AG05-C001",
+    "TER-AG06-C001",
+    "TER-AG07-C001",
+    "TER-AG08-C001",
+    "TER-AG09-C001",
+    "TER-AG10-C001",
+    "TER-INT-C001",
+    "TER-AG10-C002",
+    "TER-AG10-C003",
+    "TER-AG09-C004"
+  ],
+  "public_reference_checks": [
+    "TER-PUBLIC-R001",
+    "TER-PUBLIC-R002",
+    "TER-PUBLIC-R003"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "negative_results": [
+    {
+      "id": "TER-AG01-N001",
+      "claim_id": "TER-AG01-C001",
+      "description": "Faster isolated kernel but higher RSS; downstream local-only control wins; long-range retrieval failures.",
+      "status": "ORIGINAL_EXPERIMENT_ONLY"
+    },
+    {
+      "id": "TER-AG02-N001",
+      "claim_id": "TER-AG02-C001",
+      "description": "Dense control with same episodic bias is stronger; finite-capacity indexes lose information.",
+      "status": "ORIGINAL_EXPERIMENT_ONLY"
+    },
+    {
+      "id": "TER-AG03-N001",
+      "claim_id": "TER-AG03-C001",
+      "description": "Detailed dependent-project results and code withheld; no public independent replication.",
+      "status": "INCONCLUSIVE"
+    },
+    {
+      "id": "TER-AG04-N001",
+      "claim_id": "TER-AG04-C001",
+      "description": "Compact control faster (11818 vs 11584 tokens/s); triple-product expressivity limitation.",
+      "status": "ORIGINAL_EXPERIMENT_ONLY"
+    },
+    {
+      "id": "TER-AG05-N001",
+      "claim_id": "TER-AG05-C001",
+      "description": "Worse loss, similar elapsed time; routing not robustly better than random.",
+      "status": "ORIGINAL_EXPERIMENT_ONLY"
+    },
+    {
+      "id": "TER-AG06-N001",
+      "claim_id": "TER-AG06-C001",
+      "description": "11% more parameters; at 512000 bytes BPE wins (3.0224 vs 3.3025 BPB).",
+      "status": "ORIGINAL_EXPERIMENT_ONLY"
+    },
+    {
+      "id": "TER-AG07-N001",
+      "claim_id": "TER-AG07-C001",
+      "description": "Only benefits redundancy; overhead without duplicates; no evidence of lower sample complexity.",
+      "status": "ORIGINAL_EXPERIMENT_ONLY"
+    },
+    {
+      "id": "TER-AG08-N001",
+      "claim_id": "TER-AG08-C001",
+      "description": "RSS barely changes; smaller batches slower; other tasks lose quality.",
+      "status": "ORIGINAL_EXPERIMENT_ONLY"
+    },
+    {
+      "id": "TER-AG09-N001",
+      "claim_id": "TER-AG09-C001",
+      "description": "Interval vs MKN includes zero; second seed at 25 s does not beat MKN; table costs memory.",
+      "status": "ORIGINAL_EXPERIMENT_ONLY"
+    },
+    {
+      "id": "TER-AG10-N001",
+      "claim_id": "TER-AG10-C001",
+      "description": "At B=1 shared slower; gain depends on identical authorized prefix and deployment.",
+      "status": "ORIGINAL_EXPERIMENT_ONLY"
+    },
+    {
+      "id": "TER-AG10-N002",
+      "claim_id": "TER-AG10-C002",
+      "description": "Contiguous caller-owned prefix tensors alias stored cache. Mutating caller inputs changes output; original documents trusted immutable input precondition. Private proposed fix clones inputs.",
+      "status": "INDEPENDENTLY_REPRODUCED"
+    },
+    {
+      "id": "TER-AG10-N003",
+      "claim_id": "TER-AG10-C003",
+      "description": "Appending suffixes with incompatible dtype silently casts. Private proposed fix rejects dtype/device mismatch.",
+      "status": "INDEPENDENTLY_REPRODUCED"
+    },
+    {
+      "id": "TER-AG09-N004",
+      "claim_id": "TER-AG09-C004",
+      "description": "Chunked loss silently accepts labels outside vocabulary. Private proposed fix validates labels, chunk size and shapes.",
+      "status": "INDEPENDENTLY_REPRODUCED"
+    }
+  ]
+}

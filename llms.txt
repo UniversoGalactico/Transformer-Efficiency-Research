@@ -1,0 +1,17 @@
+# Transformer Efficiency Research
+
+> Paused research prototype, research archive candidate with standalone mathematical checks. No claim of general superiority.
+
+- [README](README.md): scope and limitations
+- [Knowledge index](KNOWLEDGE_INDEX.json): entry point
+- [Claims](CLAIMS_REGISTRY.json): evidence labels and stable IDs
+- [Experiments](EXPERIMENT_REGISTRY.json): configurations and reported results
+- [Negative results](NEGATIVE_RESULTS.json): limitations
+- [Agent instructions](AGENTS.md): verification and rights policy
+- [Reproducibility](docs/REPRODUCIBILITY.md): actual checks and missing materials
+
+- docs/SECOND_AUDIT.md: second audit, source integrity, test scope, boundary failures.
+- results/round2_audit.json: fresh functional and isolated benchmark summary.
+- results/historical_crosscheck.json: historical arithmetic cross-check (not fresh training).
+
+- [Public reference checks](docs/PUBLIC_REFERENCE_CHECKS.md): reproducible mathematical identities, not historical implementation.

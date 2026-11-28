@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "status": "CONDITIONAL",
+  "publication_verdict": "READY_FOR_OWNER_APPROVAL",
+  "owner_approval": false,
+  "license_granted": false,
+  "original_source_included": false,
+  "historical_data_included": false,
+  "weights_included": false,
+  "scope": "new factual summaries, registry tools and standalone mathematical checks only",
+  "note": "Owner approved Apache-2.0 for eligible newly prepared code and documentation. License text staged. Public disclosure, entitlement and remote checks remain pending; no historical material included.",
+  "technical_status": "READY_FOR_PRIVATE_STAGING",
+  "proposed_license": "Apache-2.0",
+  "license_approved": true,
+  "license_text_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+}

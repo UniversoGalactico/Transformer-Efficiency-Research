@@ -1,0 +1,5 @@
+# Approved license selection — Apache-2.0
+
+Owner-approved selection for this bounded archive: Apache-2.0 for the newly prepared eligible software and documentation together, to simplify first-release administration and include its express contributor patent terms. Only rights the grantor actually holds can be licensed. This does not license underlying historical implementations, data, trained weights, private projects or referenced papers. No claim of exclusive ownership over facts or AI-generated output is made.
+
+MIT and BSD-3-Clause are shorter permissive alternatives; CC BY 4.0 is an alternative for documentation if separate licensing is wanted. The owner approved Apache-2.0; the standard license text is staged at [LICENSE](../LICENSE). Entitlement, attribution and explicit public disclosure approval still require confirmation. Official texts: [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0.html), [MIT](https://opensource.org/license/mit), [BSD-3-Clause](https://opensource.org/license/bsd-3-clause), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode).

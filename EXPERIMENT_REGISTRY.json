@@ -1,0 +1,338 @@
+{
+  "schema_version": 1,
+  "experiments": [
+    {
+      "id": "TER-AG01-E001",
+      "claim_id": "TER-AG01-C001",
+      "configuration": "Isolated CPU attention, T=8192, B=1, H=4, d=32, 2 threads, median of 5",
+      "baseline": "SDPA",
+      "method": "stable SHELL",
+      "baseline_result": "524.865 ms; peak RSS 261.49 MiB",
+      "method_result": "83.293 ms; peak RSS 368.92 MiB",
+      "hardware": "CPU where explicitly reported; original exact host not fully normalized",
+      "seed_count": null,
+      "raw_data_available": false,
+      "source_evidence": {
+        "type": "historical report",
+        "sha256": "7fdfe2ec00473cce990b7845775d7356ac45561c08cbece41920b77a3ffc7e1c",
+        "availability": "withheld; private archive only",
+        "public_locator": null,
+        "verification": "report inspected; raw run not independently reproduced"
+      },
+      "independent_reproduction": false,
+      "historical_record_crosscheck": "results/historical_crosscheck.json",
+      "historical_source_sha256": [
+        "de4a326bc6e18594b1fbdf35e69abfe495322bd0955a24c5e978d701abde39ac",
+        "7995810aa7099b75e6702259e19f1a83d604531f79a98dbbadaf0c6a2a34b041"
+      ],
+      "raw_data_availability": "selected raw records available privately, withheld publicly"
+    },
+    {
+      "id": "TER-AG02-E001",
+      "claim_id": "TER-AG02-C001",
+      "configuration": "Synthetic retrieval, 67,824 parameters, seed 1, 720,000 tokens, nine tasks at lengths 50/100/200",
+      "baseline": "Dense episodic SDPA",
+      "method": "learned hash + extra probes",
+      "baseline_result": "87.89% macro accuracy",
+      "method_result": "77.28% macro accuracy",
+      "hardware": "CPU where explicitly reported; original exact host not fully normalized",
+      "seed_count": 1,
+      "raw_data_available": false,
+      "source_evidence": {
+        "type": "historical report",
+        "sha256": "3523e37679cb9dccf9b3fb7cafbc599460d92c144289397114059dfc6cbb2435",
+        "availability": "withheld; private archive only",
+        "public_locator": null,
+        "verification": "report inspected; raw run not independently reproduced"
+      },
+      "independent_reproduction": false,
+      "historical_record_crosscheck": "results/historical_crosscheck.json",
+      "historical_source_sha256": [
+        "49b1df5a349a47ac6944d207ca784481dd6c5fed227c355ac10179355be690f8",
+        "3ae52911fa764b773f54eff0f67f6c7a9bc1d7b3287eb610ed48601f1891a08b",
+        "57755bc1deec827782f927307e13faab4d7d90a5d214874579a2a144a2fe3479"
+      ],
+      "raw_data_availability": "selected raw records available privately, withheld publicly"
+    },
+    {
+      "id": "TER-AG03-E001",
+      "claim_id": "TER-AG03-C001",
+      "configuration": "Historical hybrid study; dependent project not cleared",
+      "baseline": "dense attention",
+      "method": "recurrent / hybrid models",
+      "baseline_result": null,
+      "method_result": null,
+      "hardware": "CPU where explicitly reported; original exact host not fully normalized",
+      "seed_count": null,
+      "raw_data_available": false,
+      "source_evidence": {
+        "type": "historical report",
+        "sha256": null,
+        "availability": "withheld; private archive only",
+        "public_locator": null,
+        "verification": "report inspected; raw run not independently reproduced"
+      },
+      "independent_reproduction": false
+    },
+    {
+      "id": "TER-AG04-E001",
+      "claim_id": "TER-AG04-C001",
+      "configuration": "Clean rerun, width 128, 3 seeds, byte prediction",
+      "baseline": "full SwiGLU; compact SwiGLU",
+      "method": "LocalGate",
+      "baseline_result": "1.953640; 1.983030 nats/byte",
+      "method_result": "1.951834 nats/byte; 632448 total parameters vs 819840 full",
+      "hardware": "CPU where explicitly reported; original exact host not fully normalized",
+      "seed_count": 3,
+      "raw_data_available": false,
+      "source_evidence": {
+        "type": "historical report",
+        "sha256": "f333930eacdcf03a978bc4502a9fdd6d5048fa63d8bb1ec9a3609c0fb53ae7d7",
+        "availability": "withheld; private archive only",
+        "public_locator": null,
+        "verification": "report inspected; raw run not independently reproduced"
+      },
+      "independent_reproduction": false,
+      "historical_record_crosscheck": "results/historical_crosscheck.json",
+      "historical_source_sha256": [
+        "2ce1ad61ab273536edf632a9c587b3f899b7a00d74a38463dc4fc43b714f7e04"
+      ],
+      "raw_data_availability": "selected raw records available privately, withheld publicly"
+    },
+    {
+      "id": "TER-AG05-E001",
+      "claim_id": "TER-AG05-C001",
+      "configuration": "Seed 23, 1,600 steps, 2,457,600 input tokens, 76,800 supervised labels; sparse probes on 400 of 1,600 steps",
+      "baseline": "fixed / random controls",
+      "method": "learned refinement",
+      "baseline_result": "307200 refinement rows; 25.0277 s; CE output 0 = 2.2013",
+      "method_result": "192927 refinement rows; 24.0222 s; CE output 0 = 2.2088",
+      "hardware": "CPU where explicitly reported; original exact host not fully normalized",
+      "seed_count": 1,
+      "raw_data_available": false,
+      "source_evidence": {
+        "type": "historical report",
+        "sha256": "6fcbe6f8911f01fc1e520e501198e09db2f838c96946f114b217d02294499559",
+        "availability": "withheld; private archive only",
+        "public_locator": null,
+        "verification": "report inspected; raw run not independently reproduced"
+      },
+      "independent_reproduction": false,
+      "historical_record_crosscheck": "results/historical_crosscheck.json",
+      "historical_source_sha256": [
+        "d4c70be6c2ba918be1c77662b3ad5ce30ea12e518b91415f6916a81971d37a3a",
+        "4df9975fa7c1159a9c7b82e6d601c35b932af28a96545169e6d8ae3e7134d77a"
+      ],
+      "raw_data_availability": "selected raw records available privately, withheld publicly"
+    },
+    {
+      "id": "TER-AG06-E001",
+      "claim_id": "TER-AG06-C001",
+      "configuration": "65 s active time, 2 seeds (7,19), real-domain subset, tokenizer fit excluded, unequal processed bytes and parameters",
+      "baseline": "BPE + memory",
+      "method": "fixed groups of 8 + memory",
+      "baseline_result": "2.6184 bits/byte; 449661 parameters (BPE+memory)",
+      "method_result": "2.5215 bits/byte; 498981 parameters (fixed x8+memory)",
+      "hardware": "CPU where explicitly reported; original exact host not fully normalized",
+      "seed_count": 2,
+      "raw_data_available": false,
+      "source_evidence": {
+        "type": "historical report",
+        "sha256": "d5a960de449e9110c8860c74c27163f707858baf0984024638355919b2e48ff2",
+        "availability": "withheld; private archive only",
+        "public_locator": null,
+        "verification": "report inspected; raw run not independently reproduced"
+      },
+      "independent_reproduction": false,
+      "historical_record_crosscheck": "results/historical_crosscheck.json",
+      "historical_source_sha256": [
+        "fbfc9ebada8721633b5698f78b3a5baba8da79727fd3ea756d70535477f3df87"
+      ],
+      "raw_data_availability": "selected raw records available privately, withheld publicly"
+    },
+    {
+      "id": "TER-AG07-E001",
+      "claim_id": "TER-AG07-C001",
+      "configuration": "Masked instruction_tech, 2 seeds; 655360 logical tokens per run; evaluation excluded from time",
+      "baseline": "no deduplication",
+      "method": "exact deduplication",
+      "baseline_result": "53.46 s",
+      "method_result": "31.15 s; 225280 physical tokens",
+      "hardware": "CPU where explicitly reported; original exact host not fully normalized",
+      "seed_count": 2,
+      "raw_data_available": false,
+      "source_evidence": {
+        "type": "historical report",
+        "sha256": "6a92a4f23ef27d8f8328031b42a88c0669c281b34ac7d36e8ebd126b9659089a",
+        "availability": "withheld; private archive only",
+        "public_locator": null,
+        "verification": "report inspected; raw run not independently reproduced"
+      },
+      "independent_reproduction": false,
+      "historical_record_crosscheck": "results/historical_crosscheck.json",
+      "historical_source_sha256": [
+        "a542e9112142fd4c1a04ef7e073bd18f40f785b107fe3a4b3bd05436b79e2513"
+      ],
+      "raw_data_availability": "selected raw records available privately, withheld publicly"
+    },
+    {
+      "id": "TER-AG08-E001",
+      "claim_id": "TER-AG08-C001",
+      "configuration": "Batch-test group; seeds 85,86; 197184 parameters; state bytes converted to KiB; process RSS separate",
+      "baseline": "AdamW",
+      "method": "compact fused optimizer",
+      "baseline_result": "1540.6 KiB state; loss 2.00585",
+      "method_result": "403.9 KiB state; loss 1.99370",
+      "hardware": "CPU where explicitly reported; original exact host not fully normalized",
+      "seed_count": 2,
+      "raw_data_available": false,
+      "source_evidence": {
+        "type": "historical report",
+        "sha256": "b5619306deea94f47cbf078ac992318ebdb220b1e7fbe583c503c923070811d6",
+        "availability": "withheld; private archive only",
+        "public_locator": null,
+        "verification": "report inspected; raw run not independently reproduced"
+      },
+      "independent_reproduction": false,
+      "historical_record_crosscheck": "results/historical_crosscheck.json",
+      "historical_source_sha256": [
+        "5520b28d709cff5d712a98804fc8a664f4df3c5717aec2626d766ed59c8386b6"
+      ],
+      "raw_data_availability": "selected raw records available privately, withheld publicly"
+    },
+    {
+      "id": "TER-AG09-E001",
+      "claim_id": "TER-AG09-C001",
+      "configuration": "Strict dedup Python, seed 13, D64 T32, 35 s budget, full test 636850 bytes; statistical control has same manifest but is not compute-matched",
+      "baseline": "tree_all; separate MKN all_modified control",
+      "method": "four-gram neural/statistical mixture",
+      "baseline_result": "2.296191; 2.211439 bits/byte",
+      "method_result": "2.189922 bits/byte",
+      "hardware": "CPU where explicitly reported; original exact host not fully normalized",
+      "seed_count": 1,
+      "raw_data_available": false,
+      "source_evidence": {
+        "type": "historical report",
+        "sha256": "04d92cfdd98da14203555b8765a5c26b0491488c7a7e5054f5dd38d61cfe7153",
+        "availability": "withheld; private archive only",
+        "public_locator": null,
+        "verification": "report inspected; raw run not independently reproduced"
+      },
+      "independent_reproduction": false,
+      "historical_record_crosscheck": "results/historical_crosscheck.json",
+      "historical_source_sha256": [
+        "d20300556f005ea81616d77e7fe5c57f179b414c9734cc4b24cc1ac1f2b5655f",
+        "6101e6982b1a479c71084103a18d427660b1a1f3b8a999d9dd23c5b76d919a0d"
+      ],
+      "raw_data_availability": "selected raw records available privately, withheld publicly"
+    },
+    {
+      "id": "TER-AG10-E001",
+      "claim_id": "TER-AG10-C001",
+      "configuration": "CPU deployment model, T=8192, B=16, 2 threads; throughput = batch / mean step time; cache bytes not process RSS",
+      "baseline": "dense replicated KV",
+      "method": "shared prefix KV",
+      "baseline_result": "185.8 tokens/s; 1156.50 MiB KV",
+      "method_result": "665.1 tokens/s; 76.50 MiB KV",
+      "hardware": "CPU where explicitly reported; original exact host not fully normalized",
+      "seed_count": null,
+      "raw_data_available": false,
+      "source_evidence": {
+        "type": "historical report",
+        "sha256": "4c6eb79f25a8837092b63cecbcb81b603b7e8f064136bef86c6efb22648cd834",
+        "availability": "withheld; private archive only",
+        "public_locator": null,
+        "verification": "report inspected; raw run not independently reproduced"
+      },
+      "independent_reproduction": false,
+      "historical_record_crosscheck": "results/historical_crosscheck.json",
+      "historical_source_sha256": [
+        "c9e39930fa3c9515f7951c4fcd8c7796f56c72b7f0b4dfcdb5f37449ec0ac1aa"
+      ],
+      "raw_data_availability": "selected raw records available privately, withheld publicly"
+    },
+    {
+      "id": "TER-INT-E001",
+      "claim_id": "TER-INT-C001",
+      "configuration": "seed 123; 4x32 random token IDs; CPU single thread; one AdamW update; four combinations; shared-prefix comparison",
+      "baseline": "dense SDPA, ordinary gradient",
+      "method": "four component combinations plus reuse checks",
+      "baseline_result": null,
+      "method_result": "PASS",
+      "hardware": "CPU, PyTorch 2.10.0+cpu",
+      "seed_count": 1,
+      "independent_reproduction": false,
+      "source_evidence": {
+        "type": "audit-generated numeric summary",
+        "public_locator": "results/compatibility_audit.json",
+        "availability": "summary included; implementation withheld",
+        "verification": "Fresh execution by the publication auditor; not independently replicated by an external researcher."
+      },
+      "external_independent_replication": false,
+      "same_auditor_reproduction": true
+    },
+    {
+      "id": "TER-AG10-E002",
+      "claim_id": "TER-AG10-C002",
+      "configuration": "Targeted boundary test using synthetic CPU inputs; unchanged original then proposed private patch",
+      "baseline": "historical implementation",
+      "method": "private hardening proposal",
+      "baseline_result": "FAIL",
+      "method_result": "PASS",
+      "hardware": "CPU PyTorch 2.10.0+cpu",
+      "seed_count": null,
+      "raw_data_available": false,
+      "independent_reproduction": false,
+      "external_independent_replication": false,
+      "source_evidence": {
+        "type": "fresh audit-generated summary",
+        "availability": "summary included; source and patches withheld",
+        "public_locator": "results/round2_audit.json",
+        "verification": "reproduced failing test on historical source and passing test on proposed private patch; same auditor, not external replication"
+      },
+      "same_auditor_reproduction": true
+    },
+    {
+      "id": "TER-AG10-E003",
+      "claim_id": "TER-AG10-C003",
+      "configuration": "Targeted boundary test using synthetic CPU inputs; unchanged original then proposed private patch",
+      "baseline": "historical implementation",
+      "method": "private hardening proposal",
+      "baseline_result": "FAIL",
+      "method_result": "PASS",
+      "hardware": "CPU PyTorch 2.10.0+cpu",
+      "seed_count": null,
+      "raw_data_available": false,
+      "independent_reproduction": false,
+      "external_independent_replication": false,
+      "source_evidence": {
+        "type": "fresh audit-generated summary",
+        "availability": "summary included; source and patches withheld",
+        "public_locator": "results/round2_audit.json",
+        "verification": "reproduced failing test on historical source and passing test on proposed private patch; same auditor, not external replication"
+      },
+      "same_auditor_reproduction": true
+    },
+    {
+      "id": "TER-AG09-E004",
+      "claim_id": "TER-AG09-C004",
+      "configuration": "Targeted boundary test using synthetic CPU inputs; unchanged original then proposed private patch",
+      "baseline": "historical implementation",
+      "method": "private hardening proposal",
+      "baseline_result": "FAIL",
+      "method_result": "PASS",
+      "hardware": "CPU PyTorch 2.10.0+cpu",
+      "seed_count": null,
+      "raw_data_available": false,
+      "independent_reproduction": false,
+      "external_independent_replication": false,
+      "source_evidence": {
+        "type": "fresh audit-generated summary",
+        "availability": "summary included; source and patches withheld",
+        "public_locator": "results/round2_audit.json",
+        "verification": "reproduced failing test on historical source and passing test on proposed private patch; same auditor, not external replication"
+      },
+      "same_auditor_reproduction": true
+    }
+  ]
+}

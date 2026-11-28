@@ -1,0 +1,7 @@
+# Instructions for research agents
+
+Start with `KNOWLEDGE_INDEX.json`, then the claim, experiment and negative-result registries. Use the stable IDs; never overwrite a historical record. Unknown values are null. A report hash proves integrity only if the corresponding report is obtained; it does not prove its findings. Do not infer a source license, download withheld data or model weights, or try to recreate private components from their identifiers. Do not assert that the historical benchmark is independently reproduced. New results need evidence, configuration, baseline, data rights, failed runs and a separate stable ID. Before executing external code, inspect it, isolate it, disable secrets and network where feasible. Respect AI-provider terms, copyright, privacy and publication gates. No automatic publishing, no model training in CI.
+
+The second audit is in `docs/SECOND_AUDIT.md`; `results/round2_audit.json` and `results/historical_crosscheck.json` are aggregate evidence only. Do not treat repeated audit cases as external scientific replication or infer permission from a hash.
+
+Public standalone checks are indexed in `KNOWLEDGE_INDEX.json` and `results/public_reference_checks.json`. IDs `TER-PUBLIC-R001` through `TER-PUBLIC-R003` identify only arithmetic validation, never historical model reproduction. The four same-auditor historical reruns are `PRELIMINARY`, not `INDEPENDENTLY_REPRODUCED`.

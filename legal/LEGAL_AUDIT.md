@@ -1,0 +1,3 @@
+# Public-facing legal status (candidate)
+
+Historical file-level redistribution rights are unresolved. Only newly prepared summaries, bibliographic metadata and registry utilities and standalone mathematical checks are proposed for release. The historical source archive, raw data, weights, binary tokenizers, logs, and dependent projects are excluded. Apache-2.0 was selected by the owner; public disclosure authorization, entitlement and applicable provider-term review remain pending. A license is not granted merely by placing code in a public repository. See [publication status](PUBLICATION_STATUS.md). This is not legal advice or an assurance of non-infringement.

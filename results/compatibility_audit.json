@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "scope": "compatibility only, random data, one update, not quality or speed benchmark",
+  "torch": "2.10.0+cpu",
+  "variants": [
+    {
+      "attention": "sdpa",
+      "ffn": "swiglu",
+      "head": "full",
+      "parameters": 115520,
+      "causality_max_abs": 0.0,
+      "dedup_gradient_max_abs": 7.450580596923828e-08,
+      "loss": 5.543342590332031
+    },
+    {
+      "attention": "sdpa",
+      "ffn": "localgate",
+      "head": "full",
+      "parameters": 99008,
+      "causality_max_abs": 0.0,
+      "dedup_gradient_max_abs": 9.313225746154785e-08,
+      "loss": 5.555220127105713
+    },
+    {
+      "attention": "shell_stable",
+      "ffn": "localgate",
+      "head": "full",
+      "parameters": 99008,
+      "causality_max_abs": 0.0,
+      "dedup_gradient_max_abs": 6.705522537231445e-08,
+      "loss": 5.555220127105713
+    },
+    {
+      "attention": "sdpa",
+      "ffn": "localgate",
+      "head": "adaptive",
+      "parameters": 110400,
+      "causality_max_abs": 0.0,
+      "dedup_gradient_max_abs": 2.8312206268310547e-07,
+      "loss": 7.829476356506348
+    }
+  ],
+  "shared_prefix_max_abs": 2.384185791015625e-07,
+  "seconds": 0.9000956040000005
+}

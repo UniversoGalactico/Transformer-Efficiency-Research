@@ -1,0 +1,276 @@
+{
+  "schema_version": 1,
+  "scope": "new CPU audit by same assistant, independent fresh executions but not external investigator replication; synthetic functional checks and isolated benchmark only; historical code withheld",
+  "torch": "2.10.0+cpu",
+  "python": "3.13.5",
+  "original_code": {
+    "attention_stress": {
+      "PASS": 945,
+      "FAIL": 0
+    },
+    "cache_boundary": {
+      "PASS": 1,
+      "FAIL": 2
+    },
+    "cache_equivalence": {
+      "PASS": 320,
+      "FAIL": 0
+    },
+    "head_boundary": {
+      "PASS": 0,
+      "FAIL": 1
+    },
+    "head_consistency": {
+      "PASS": 96,
+      "FAIL": 0
+    },
+    "integrated_model": {
+      "PASS": 540,
+      "FAIL": 0
+    }
+  },
+  "proposed_private_patch": {
+    "attention_stress": {
+      "PASS": 945,
+      "FAIL": 0
+    },
+    "cache_boundary": {
+      "PASS": 3,
+      "FAIL": 0
+    },
+    "cache_equivalence": {
+      "PASS": 320,
+      "FAIL": 0
+    },
+    "head_boundary": {
+      "PASS": 1,
+      "FAIL": 0
+    },
+    "head_consistency": {
+      "PASS": 96,
+      "FAIL": 0
+    },
+    "integrated_model": {
+      "PASS": 540,
+      "FAIL": 0
+    }
+  },
+  "findings": [
+    {
+      "id": "TER-R2-F001",
+      "component": "AG10",
+      "severity": "hardening gap",
+      "description": "Contiguous caller-owned prefix tensors alias stored cache. Mutating caller inputs changes output; original documents trusted immutable input precondition. Private proposed fix clones inputs."
+    },
+    {
+      "id": "TER-R2-F002",
+      "component": "AG10",
+      "severity": "validation gap",
+      "description": "Appending suffixes with incompatible dtype silently casts. Private proposed fix rejects dtype/device mismatch."
+    },
+    {
+      "id": "TER-R2-F003",
+      "component": "AG09",
+      "severity": "correctness gap",
+      "description": "Chunked loss silently accepts labels outside vocabulary. Private proposed fix validates labels, chunk size and shapes."
+    }
+  ],
+  "isolated_attention_benchmark": [
+    {
+      "method": "sdpa",
+      "length": 2048,
+      "heads": 4,
+      "dim": 32,
+      "threads": 2,
+      "seed": 17,
+      "median_ms": 43.02069899995331,
+      "peak_rss_mib": 268.453125,
+      "times_ms": [
+        40.05641200001264,
+        45.182213999964915,
+        43.02069899995331,
+        43.365849999986494,
+        42.33524400001443
+      ]
+    },
+    {
+      "method": "sdpa",
+      "length": 512,
+      "heads": 4,
+      "dim": 32,
+      "threads": 2,
+      "seed": 17,
+      "median_ms": 4.294737000009263,
+      "peak_rss_mib": 258.8125,
+      "times_ms": [
+        4.294737000009263,
+        4.218791999960558,
+        4.375268999979198,
+        4.293384999982663,
+        4.311361999953078
+      ]
+    },
+    {
+      "method": "sdpa",
+      "length": 8192,
+      "heads": 4,
+      "dim": 32,
+      "threads": 2,
+      "seed": 17,
+      "median_ms": 552.0848679999517,
+      "peak_rss_mib": 307.625,
+      "times_ms": [
+        602.4046620000263,
+        527.1571370000174,
+        552.0848679999517,
+        526.3623959999677,
+        557.5355899999295
+      ]
+    },
+    {
+      "method": "shell_stable",
+      "length": 2048,
+      "heads": 4,
+      "dim": 32,
+      "threads": 2,
+      "seed": 17,
+      "median_ms": 17.524267999988297,
+      "peak_rss_mib": 301.01171875,
+      "times_ms": [
+        23.649971000054393,
+        20.05931899998359,
+        17.248452999979236,
+        17.524267999988297,
+        15.225567000015872
+      ]
+    },
+    {
+      "method": "shell_stable",
+      "length": 512,
+      "heads": 4,
+      "dim": 32,
+      "threads": 2,
+      "seed": 17,
+      "median_ms": 4.232383000044138,
+      "peak_rss_mib": 266.5859375,
+      "times_ms": [
+        4.478834999986248,
+        3.906139999912739,
+        3.676552999991145,
+        4.438034000031621,
+        4.232383000044138
+      ]
+    },
+    {
+      "method": "shell_stable",
+      "length": 8192,
+      "heads": 4,
+      "dim": 32,
+      "threads": 2,
+      "seed": 17,
+      "median_ms": 70.46948800007158,
+      "peak_rss_mib": 429.23828125,
+      "times_ms": [
+        98.08957099994586,
+        68.60107600004994,
+        62.11079399997743,
+        70.46948800007158,
+        72.06546899999466
+      ]
+    }
+  ],
+  "benchmark_scope": "same historical harness, CPU 2 threads, B1 H4 d32, two warmups and five measured forward+backward iterations; distinct processes, peak process RSS; not a quality or model throughput result",
+  "mathematical_reference": {
+    "scope": "CPU synthetic mathematical reference; no weights or data; approximated shell compared to its own dense hybrid formula, not dense softmax equivalence",
+    "groups": {
+      "dense_hybrid_reference": {
+        "PASS": 336,
+        "FAIL": 0
+      },
+      "extreme_negative_logits": {
+        "PASS": 4,
+        "FAIL": 1
+      },
+      "ffn_projection_equivalence": {
+        "PASS": 216,
+        "FAIL": 0
+      },
+      "ffn_shapes": {
+        "PASS": 624,
+        "FAIL": 0
+      }
+    },
+    "known_historical_failure": "The original unstable shell variant returns an incorrect value on a one-key extreme-negative-logit counterexample. Stable variants are separately tested."
+  },
+  "additional_workstreams": {
+    "AG02": {
+      "historical_suite_exit_code": 0,
+      "output_records": 108,
+      "scope": "original suite: causal isolation, scan gradients, retrieval oracles, known retrieval counterexamples and packed/conditional equivalence; records are not individual assertions"
+    },
+    "AG06": {
+      "new_synthetic_groups": {
+        "arithmetic_roundtrip": {
+          "PASS": 120
+        },
+        "framed_codec": {
+          "PASS": 24
+        },
+        "hybrid_roundtrip": {
+          "PASS": 576
+        },
+        "lz_roundtrip": {
+          "PASS": 96
+        }
+      },
+      "scope": "lossless byte roundtrips, arithmetic distributions, frame bounds and CRC; no native backend, learned models or datasets"
+    },
+    "AG07": {
+      "historical_suite_exit_code": 0,
+      "unit_tests_passed": 8,
+      "scope": "aggregation/variance and stratified/multifidelity gradient identities on small synthetic models"
+    },
+    "AG08": {
+      "historical_suite_exit_code": 0,
+      "configurations": [
+        {
+          "width": 64,
+          "batch": 8,
+          "length": 48,
+          "vocab": 256,
+          "unique": 211,
+          "max_output_error": 0.0,
+          "gradient_relative_error": 3.917972303219564e-08
+        },
+        {
+          "width": 128,
+          "batch": 8,
+          "length": 64,
+          "vocab": 256,
+          "unique": 216,
+          "max_output_error": 0.0,
+          "gradient_relative_error": 3.4732801946315654e-08
+        },
+        {
+          "width": 256,
+          "batch": 4,
+          "length": 128,
+          "vocab": 256,
+          "unique": 225,
+          "max_output_error": 0.0,
+          "gradient_relative_error": 2.756546600282445e-08
+        },
+        {
+          "width": 128,
+          "batch": 4,
+          "length": 128,
+          "vocab": 8192,
+          "unique": 488,
+          "max_output_error": 0.0,
+          "gradient_relative_error": 2.8795886503825873e-08
+        }
+      ],
+      "scope": "token deduplication equivalence of logits and gradients, not memory/throughput gains"
+    }
+  }
+}

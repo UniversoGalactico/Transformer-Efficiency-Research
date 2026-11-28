@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "status": "PASS",
+  "kind": "standalone mathematical checks, not historical replication",
+  "seed": 28112026,
+  "checks": [
+    {
+      "id": "TER-PUBLIC-R001",
+      "related_claim": "TER-AG09-C004",
+      "cases": 360,
+      "max_absolute_error": 2.2737367544323206e-13,
+      "scope": "finite integer logits; no model head, gradient, or performance validation"
+    },
+    {
+      "id": "TER-PUBLIC-R002",
+      "related_claims": [
+        "TER-AG07-C001",
+        "TER-AG08-C001"
+      ],
+      "cases": 240,
+      "scope": "exact rational means; not gradient or training equivalence for stochastic models"
+    },
+    {
+      "id": "TER-PUBLIC-R003",
+      "related_claim": "TER-AG10-C001",
+      "cases": 128,
+      "scope": "ideal raw K/V bytes only; excludes allocator, metadata, copy, authorization and isolation costs"
+    }
+  ],
+  "total_cases": 728
+}

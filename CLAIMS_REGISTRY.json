@@ -1,0 +1,267 @@
+{
+  "schema_version": 1,
+  "claims": [
+    {
+      "id": "TER-AG01-C001",
+      "agent": "AG01",
+      "topic": "Attention",
+      "status": "ORIGINAL_EXPERIMENT_ONLY",
+      "experiment_id": "TER-AG01-E001",
+      "negative_id": "TER-AG01-N001",
+      "document": "research/AG01/README.md",
+      "claim": "stable SHELL compared with SDPA",
+      "limitation": "Faster isolated kernel but higher RSS; downstream local-only control wins; long-range retrieval failures.",
+      "evidence": {
+        "type": "historical report",
+        "sha256": "7fdfe2ec00473cce990b7845775d7356ac45561c08cbece41920b77a3ffc7e1c",
+        "availability": "withheld; private archive only",
+        "public_locator": null,
+        "verification": "report inspected; raw run not independently reproduced"
+      },
+      "novelty": "Variant of existing attention approximations"
+    },
+    {
+      "id": "TER-AG02-C001",
+      "agent": "AG02",
+      "topic": "Selective retrieval",
+      "status": "ORIGINAL_EXPERIMENT_ONLY",
+      "experiment_id": "TER-AG02-E001",
+      "negative_id": "TER-AG02-N001",
+      "document": "research/AG02/README.md",
+      "claim": "learned hash + extra probes compared with Dense episodic SDPA",
+      "limitation": "Dense control with same episodic bias is stronger; finite-capacity indexes lose information.",
+      "evidence": {
+        "type": "historical report",
+        "sha256": "3523e37679cb9dccf9b3fb7cafbc599460d92c144289397114059dfc6cbb2435",
+        "availability": "withheld; private archive only",
+        "public_locator": null,
+        "verification": "report inspected; raw run not independently reproduced"
+      },
+      "novelty": "Combination of learned indexing and episodic retrieval"
+    },
+    {
+      "id": "TER-AG03-C001",
+      "agent": "AG03",
+      "topic": "Hybrid sequence models",
+      "status": "INCONCLUSIVE",
+      "experiment_id": "TER-AG03-E001",
+      "negative_id": "TER-AG03-N001",
+      "document": "research/AG03/README.md",
+      "claim": "recurrent / hybrid models compared with dense attention",
+      "limitation": "Detailed dependent-project results and code withheld; no public independent replication.",
+      "evidence": {
+        "type": "historical report",
+        "sha256": null,
+        "availability": "withheld; private archive only",
+        "public_locator": null,
+        "verification": "report inspected; raw run not independently reproduced"
+      },
+      "novelty": "Experimental combination; novelty unestablished"
+    },
+    {
+      "id": "TER-AG04-C001",
+      "agent": "AG04",
+      "topic": "Feed-forward layers",
+      "status": "ORIGINAL_EXPERIMENT_ONLY",
+      "experiment_id": "TER-AG04-E001",
+      "negative_id": "TER-AG04-N001",
+      "document": "research/AG04/README.md",
+      "claim": "LocalGate compared with full SwiGLU; compact SwiGLU",
+      "limitation": "Compact control faster (11818 vs 11584 tokens/s); triple-product expressivity limitation.",
+      "evidence": {
+        "type": "historical report",
+        "sha256": "f333930eacdcf03a978bc4502a9fdd6d5048fa63d8bb1ec9a3609c0fb53ae7d7",
+        "availability": "withheld; private archive only",
+        "public_locator": null,
+        "verification": "report inspected; raw run not independently reproduced"
+      },
+      "novelty": "Variant of structured gated FFN"
+    },
+    {
+      "id": "TER-AG05-C001",
+      "agent": "AG05",
+      "topic": "Adaptive computation",
+      "status": "ORIGINAL_EXPERIMENT_ONLY",
+      "experiment_id": "TER-AG05-E001",
+      "negative_id": "TER-AG05-N001",
+      "document": "research/AG05/README.md",
+      "claim": "learned refinement compared with fixed / random controls",
+      "limitation": "Worse loss, similar elapsed time; routing not robustly better than random.",
+      "evidence": {
+        "type": "historical report",
+        "sha256": "6fcbe6f8911f01fc1e520e501198e09db2f838c96946f114b217d02294499559",
+        "availability": "withheld; private archive only",
+        "public_locator": null,
+        "verification": "report inspected; raw run not independently reproduced"
+      },
+      "novelty": "Variant of adaptive computation"
+    },
+    {
+      "id": "TER-AG06-C001",
+      "agent": "AG06",
+      "topic": "Sequence compression",
+      "status": "ORIGINAL_EXPERIMENT_ONLY",
+      "experiment_id": "TER-AG06-E001",
+      "negative_id": "TER-AG06-N001",
+      "document": "research/AG06/README.md",
+      "claim": "fixed groups of 8 + memory compared with BPE + memory",
+      "limitation": "11% more parameters; at 512000 bytes BPE wins (3.0224 vs 3.3025 BPB).",
+      "evidence": {
+        "type": "historical report",
+        "sha256": "d5a960de449e9110c8860c74c27163f707858baf0984024638355919b2e48ff2",
+        "availability": "withheld; private archive only",
+        "public_locator": null,
+        "verification": "report inspected; raw run not independently reproduced"
+      },
+      "novelty": "Variant of hierarchical byte patching"
+    },
+    {
+      "id": "TER-AG07-C001",
+      "agent": "AG07",
+      "topic": "Learning efficiency",
+      "status": "ORIGINAL_EXPERIMENT_ONLY",
+      "experiment_id": "TER-AG07-E001",
+      "negative_id": "TER-AG07-N001",
+      "document": "research/AG07/README.md",
+      "claim": "exact deduplication compared with no deduplication",
+      "limitation": "Only benefits redundancy; overhead without duplicates; no evidence of lower sample complexity.",
+      "evidence": {
+        "type": "historical report",
+        "sha256": "6a92a4f23ef27d8f8328031b42a88c0669c281b34ac7d36e8ebd126b9659089a",
+        "availability": "withheld; private archive only",
+        "public_locator": null,
+        "verification": "report inspected; raw run not independently reproduced"
+      },
+      "novelty": "Independent empirical check of exact computation reuse"
+    },
+    {
+      "id": "TER-AG08-C001",
+      "agent": "AG08",
+      "topic": "Training optimization",
+      "status": "ORIGINAL_EXPERIMENT_ONLY",
+      "experiment_id": "TER-AG08-E001",
+      "negative_id": "TER-AG08-N001",
+      "document": "research/AG08/README.md",
+      "claim": "compact fused optimizer compared with AdamW",
+      "limitation": "RSS barely changes; smaller batches slower; other tasks lose quality.",
+      "evidence": {
+        "type": "historical report",
+        "sha256": "b5619306deea94f47cbf078ac992318ebdb220b1e7fbe583c503c923070811d6",
+        "availability": "withheld; private archive only",
+        "public_locator": null,
+        "verification": "report inspected; raw run not independently reproduced"
+      },
+      "novelty": "Variant of optimizer-state compression"
+    },
+    {
+      "id": "TER-AG09-C001",
+      "agent": "AG09",
+      "topic": "Output prediction",
+      "status": "ORIGINAL_EXPERIMENT_ONLY",
+      "experiment_id": "TER-AG09-E001",
+      "negative_id": "TER-AG09-N001",
+      "document": "research/AG09/README.md",
+      "claim": "four-gram neural/statistical mixture compared with tree; four-gram MKN",
+      "limitation": "Interval vs MKN includes zero; second seed at 25 s does not beat MKN; table costs memory.",
+      "evidence": {
+        "type": "historical report",
+        "sha256": "04d92cfdd98da14203555b8765a5c26b0491488c7a7e5054f5dd38d61cfe7153",
+        "availability": "withheld; private archive only",
+        "public_locator": null,
+        "verification": "report inspected; raw run not independently reproduced"
+      },
+      "novelty": "Combination of adaptive softmax and statistical models"
+    },
+    {
+      "id": "TER-AG10-C001",
+      "agent": "AG10",
+      "topic": "Inference",
+      "status": "ORIGINAL_EXPERIMENT_ONLY",
+      "experiment_id": "TER-AG10-E001",
+      "negative_id": "TER-AG10-N001",
+      "document": "research/AG10/README.md",
+      "claim": "shared prefix KV compared with dense replicated KV",
+      "limitation": "At B=1 shared slower; gain depends on identical authorized prefix and deployment.",
+      "evidence": {
+        "type": "historical report",
+        "sha256": "4c6eb79f25a8837092b63cecbcb81b603b7e8f064136bef86c6efb22648cd834",
+        "availability": "withheld; private archive only",
+        "public_locator": null,
+        "verification": "report inspected; raw run not independently reproduced"
+      },
+      "novelty": "Independent empirical test of prefix sharing"
+    },
+    {
+      "id": "TER-INT-C001",
+      "agent": "INTEGRATION",
+      "topic": "Compatibility smoke",
+      "status": "PRELIMINARY",
+      "experiment_id": "TER-INT-E001",
+      "negative_id": null,
+      "document": "docs/REPRODUCIBILITY.md",
+      "claim": "Four historical component combinations passed a deterministic synthetic compatibility check on a new execution.",
+      "limitation": "No training-quality, performance or scaling result; historical source remains withheld.",
+      "evidence": {
+        "type": "audit-generated numeric summary",
+        "public_locator": "results/compatibility_audit.json",
+        "availability": "summary included; implementation withheld",
+        "verification": "Fresh execution by the publication auditor; not independently replicated by an external researcher."
+      },
+      "novelty": "Functional verification only"
+    },
+    {
+      "id": "TER-AG10-C002",
+      "agent": "AG10",
+      "topic": "API hardening",
+      "status": "PRELIMINARY",
+      "experiment_id": "TER-AG10-E002",
+      "negative_id": "TER-AG10-N002",
+      "document": "docs/SECOND_AUDIT.md",
+      "claim": "Contiguous caller-owned prefix tensors alias stored cache. Mutating caller inputs changes output; original documents trusted immutable input precondition. Private proposed fix clones inputs.",
+      "limitation": "Synthetic CPU boundary check; not a production-security guarantee or evidence of a quality improvement.",
+      "evidence": {
+        "type": "fresh audit-generated summary",
+        "availability": "summary included; source and patches withheld",
+        "public_locator": "results/round2_audit.json",
+        "verification": "reproduced failing test on historical source and passing test on proposed private patch; same auditor, not external replication"
+      },
+      "novelty": "Correctness review only"
+    },
+    {
+      "id": "TER-AG10-C003",
+      "agent": "AG10",
+      "topic": "API hardening",
+      "status": "PRELIMINARY",
+      "experiment_id": "TER-AG10-E003",
+      "negative_id": "TER-AG10-N003",
+      "document": "docs/SECOND_AUDIT.md",
+      "claim": "Appending suffixes with incompatible dtype silently casts. Private proposed fix rejects dtype/device mismatch.",
+      "limitation": "Synthetic CPU boundary check; not a production-security guarantee or evidence of a quality improvement.",
+      "evidence": {
+        "type": "fresh audit-generated summary",
+        "availability": "summary included; source and patches withheld",
+        "public_locator": "results/round2_audit.json",
+        "verification": "reproduced failing test on historical source and passing test on proposed private patch; same auditor, not external replication"
+      },
+      "novelty": "Correctness review only"
+    },
+    {
+      "id": "TER-AG09-C004",
+      "agent": "AG09",
+      "topic": "API hardening",
+      "status": "PRELIMINARY",
+      "experiment_id": "TER-AG09-E004",
+      "negative_id": "TER-AG09-N004",
+      "document": "docs/SECOND_AUDIT.md",
+      "claim": "Chunked loss silently accepts labels outside vocabulary. Private proposed fix validates labels, chunk size and shapes.",
+      "limitation": "Synthetic CPU boundary check; not a production-security guarantee or evidence of a quality improvement.",
+      "evidence": {
+        "type": "fresh audit-generated summary",
+        "availability": "summary included; source and patches withheld",
+        "public_locator": "results/round2_audit.json",
+        "verification": "reproduced failing test on historical source and passing test on proposed private patch; same auditor, not external replication"
+      },
+      "novelty": "Correctness review only"
+    }
+  ]
+}

@@ -1,0 +1,330 @@
+{
+  "schema_version": 1,
+  "scope": "selected archived values and arithmetic, not new training or independent scientific replication; source files withheld",
+  "workstreams": [
+    {
+      "agent": "AG01",
+      "source_sha256": [
+        "de4a326bc6e18594b1fbdf35e69abfe495322bd0955a24c5e978d701abde39ac",
+        "7995810aa7099b75e6702259e19f1a83d604531f79a98dbbadaf0c6a2a34b041"
+      ],
+      "metrics": {
+        "sdpa": {
+          "median_ms": 524.8649449999903,
+          "peak_rss_mib": 261.48828125
+        },
+        "shell_stable": {
+          "median_ms": 83.29285499996786,
+          "peak_rss_mib": 368.91796875
+        }
+      },
+      "note": "Recomputed medians from five samples; isolated CPU backward, not end-to-end.",
+      "evidence_status": "HISTORICAL_RECORD_CROSSCHECK_ONLY"
+    },
+    {
+      "agent": "AG02",
+      "source_sha256": [
+        "49b1df5a349a47ac6944d207ca784481dd6c5fed227c355ac10179355be690f8",
+        "3ae52911fa764b773f54eff0f67f6c7a9bc1d7b3287eb610ed48601f1891a08b",
+        "57755bc1deec827782f927307e13faab4d7d90a5d214874579a2a144a2fe3479"
+      ],
+      "metrics": {
+        "densehop_gate_all_adapt_rel": {
+          "accuracy": 0.878858024691358,
+          "seed": 1,
+          "tokens": 720000,
+          "seconds": 33.93442522400028,
+          "by_length": {
+            "50": 0.8912037037037037,
+            "100": 0.8831018518518519,
+            "200": 0.8622685185185185
+          }
+        },
+        "hash_gate_all_multi_adapt_rel": {
+          "accuracy": 0.7727623456790124,
+          "seed": 1,
+          "tokens": 720000,
+          "seconds": 54.698693829999684,
+          "by_length": {
+            "50": 0.8206018518518519,
+            "100": 0.7662037037037037,
+            "200": 0.7314814814814815
+          }
+        }
+      },
+      "note": "Summary arithmetic checked; linked individual run files; single-seed synthetic comparison.",
+      "evidence_status": "HISTORICAL_RECORD_CROSSCHECK_ONLY"
+    },
+    {
+      "agent": "AG03",
+      "source_sha256": [],
+      "metrics": {},
+      "note": "Dependent project not authorized; no public quantitative result.",
+      "evidence_status": "WITHHELD"
+    },
+    {
+      "agent": "AG04",
+      "source_sha256": [
+        "2ce1ad61ab273536edf632a9c587b3f899b7a00d74a38463dc4fc43b714f7e04"
+      ],
+      "metrics": {
+        "compact": {
+          "mean_test_nats_per_byte": 1.9830304731925328,
+          "mean_tokens_per_second": 11818.098084371777,
+          "seeds": [
+            717,
+            818,
+            919
+          ],
+          "parameters": 635520
+        },
+        "localgate": {
+          "mean_test_nats_per_byte": 1.9518339559435844,
+          "mean_tokens_per_second": 11583.592792664838,
+          "seeds": [
+            717,
+            818,
+            919
+          ],
+          "parameters": 632448
+        },
+        "swiglu": {
+          "mean_test_nats_per_byte": 1.9536401455601056,
+          "mean_tokens_per_second": 9991.567116234675,
+          "seeds": [
+            717,
+            818,
+            919
+          ],
+          "parameters": 819840
+        }
+      },
+      "note": "Recomputed three-seed arithmetic means from raw JSONL; not exact parameter match.",
+      "evidence_status": "HISTORICAL_RECORD_CROSSCHECK_ONLY"
+    },
+    {
+      "agent": "AG05",
+      "source_sha256": [
+        "d4c70be6c2ba918be1c77662b3ad5ce30ea12e518b91415f6916a81971d37a3a",
+        "4df9975fa7c1159a9c7b82e6d601c35b932af28a96545169e6d8ae3e7134d77a"
+      ],
+      "metrics": {
+        "full_rows_derived": 307200,
+        "sparse_rows": 192927,
+        "reduction_fraction": 0.37198242187499997,
+        "full_seconds": 25.027742738,
+        "sparse_seconds": 24.022162468999994,
+        "seed": 23
+      },
+      "note": "Full-row count derived from four refinement steps per supervised example; unequal run affinity and contention.",
+      "evidence_status": "HISTORICAL_RECORD_CROSSCHECK_ONLY"
+    },
+    {
+      "agent": "AG06",
+      "source_sha256": [
+        "fbfc9ebada8721633b5698f78b3a5baba8da79727fd3ea756d70535477f3df87"
+      ],
+      "metrics": {
+        "bpe_mv": {
+          "mean_real_bpb": 2.618433385719803,
+          "parameters": 449661,
+          "seeds": [
+            7,
+            19
+          ],
+          "bytes_seen": [
+            1438720,
+            1121280
+          ],
+          "active_seconds": [
+            65.1171774389968,
+            65.36961292699652
+          ],
+          "fixed_bytes": [
+            {
+              "seed": 7,
+              "bytes_seen": 512000,
+              "real_bpb": 3.010040339913192,
+              "seconds": 27.020126800996422
+            },
+            {
+              "seed": 19,
+              "bytes_seen": 512000,
+              "real_bpb": 3.034847631167791,
+              "seconds": 31.835254590997465
+            }
+          ]
+        },
+        "fixed_mv": {
+          "mean_real_bpb": 2.521519324067399,
+          "parameters": 498981,
+          "seeds": [
+            7,
+            19
+          ],
+          "bytes_seen": [
+            4403200,
+            3353600
+          ],
+          "active_seconds": [
+            65.06343177200597,
+            65.00553003999221
+          ],
+          "fixed_bytes": [
+            {
+              "seed": 7,
+              "bytes_seen": 512000,
+              "real_bpb": 3.296958671395181,
+              "seconds": 7.853965336000783
+            },
+            {
+              "seed": 19,
+              "bytes_seen": 512000,
+              "real_bpb": 3.308036805845948,
+              "seconds": 10.147274691998064
+            }
+          ]
+        }
+      },
+      "note": "Recomputed mean from two seed summaries; 65 s active budget, tokenizer fitting excluded; real-domain subset.",
+      "evidence_status": "HISTORICAL_RECORD_CROSSCHECK_ONLY"
+    },
+    {
+      "agent": "AG07",
+      "source_sha256": [
+        "a542e9112142fd4c1a04ef7e073bd18f40f785b107fe3a4b3bd05436b79e2513"
+      ],
+      "metrics": [
+        {
+          "family": "masked",
+          "dataset": "instruction_tech",
+          "mode": "masked_selected",
+          "n": "2",
+          "loss": "2.6880674958229065",
+          "physical_tokens": "225280",
+          "logical_tokens": "655360",
+          "wall_no_eval_s": "31.152761405499973",
+          "peak_rss_mib": "379.998046875"
+        },
+        {
+          "family": "masked",
+          "dataset": "instruction_tech",
+          "mode": "micro",
+          "n": "2",
+          "loss": "2.6880674734711647",
+          "physical_tokens": "655360",
+          "logical_tokens": "655360",
+          "wall_no_eval_s": "53.45966226200039",
+          "peak_rss_mib": "400.3515625"
+        }
+      ],
+      "note": "Matched reported mean time to archived summary; not rerun quality or timing.",
+      "evidence_status": "HISTORICAL_RECORD_CROSSCHECK_ONLY"
+    },
+    {
+      "agent": "AG08",
+      "source_sha256": [
+        "5520b28d709cff5d712a98804fc8a664f4df3c5717aec2626d766ed59c8386b6"
+      ],
+      "metrics": [
+        {
+          "family": "batch-test",
+          "method": "fused_adamw",
+          "n": 2,
+          "seeds": [
+            85,
+            86
+          ],
+          "params": 197184,
+          "loss": 2.005847804248333,
+          "state_bytes": 1577580,
+          "rss_kib": 344618,
+          "train_seconds": 14.303595966999183
+        },
+        {
+          "family": "batch-test",
+          "method": "fused_compact",
+          "n": 2,
+          "seeds": [
+            85,
+            86
+          ],
+          "params": 197184,
+          "loss": 1.9936994910240173,
+          "state_bytes": 413568,
+          "rss_kib": 344006,
+          "train_seconds": 11.349094375000732
+        }
+      ],
+      "note": "Optimizer state bytes not process RSS. Two-seed group; archived summary checked.",
+      "evidence_status": "HISTORICAL_RECORD_CROSSCHECK_ONLY"
+    },
+    {
+      "agent": "AG09",
+      "source_sha256": [
+        "d20300556f005ea81616d77e7fe5c57f179b414c9734cc4b24cc1ac1f2b5655f",
+        "6101e6982b1a479c71084103a18d427660b1a1f3b8a999d9dd23c5b76d919a0d"
+      ],
+      "metrics": {
+        "tree_all": {
+          "bpb": 2.296190989933451,
+          "bytes": 636850,
+          "tokens": 306302,
+          "documents": 19
+        },
+        "packed_kn4_tree": {
+          "bpb": 2.1899222437918673,
+          "bytes": 636850,
+          "tokens": 306302,
+          "documents": 19
+        },
+        "all_modified": {
+          "bpb": 2.211438584619659,
+          "bytes": 636850,
+          "tokens": 306302,
+          "documents": 19
+        }
+      },
+      "note": "Recomputed full-test BPB from document totals; manifests identical. Statistical model is separate control, not matched compute. One seed; historical split overlap elsewhere and repeated test consultation.",
+      "evidence_status": "HISTORICAL_RECORD_CROSSCHECK_ONLY"
+    },
+    {
+      "agent": "AG10",
+      "source_sha256": [
+        "c9e39930fa3c9515f7951c4fcd8c7796f56c72b7f0b4dfcdb5f37449ec0ac1aa"
+      ],
+      "metrics": [
+        {
+          "batch": 1,
+          "mode": "dense",
+          "median_ms": 6.346462000010433,
+          "tokens_per_second": 153.718508362387,
+          "cache_mib": 72.28125
+        },
+        {
+          "batch": 1,
+          "mode": "shared",
+          "median_ms": 7.169493499759483,
+          "tokens_per_second": 129.83912550978638,
+          "cache_mib": 72.28125
+        },
+        {
+          "batch": 16,
+          "mode": "dense",
+          "median_ms": 81.25005149986464,
+          "tokens_per_second": 185.75062124901137,
+          "cache_mib": 1156.5
+        },
+        {
+          "batch": 16,
+          "mode": "shared",
+          "median_ms": 23.839823499884005,
+          "tokens_per_second": 665.1203277234292,
+          "cache_mib": 76.5
+        }
+      ],
+      "note": "Recomputed median latency and mean-based throughput; historical weight-based quality not rerun; cache allocated bytes not RSS.",
+      "evidence_status": "HISTORICAL_RECORD_CROSSCHECK_ONLY"
+    }
+  ]
+}
