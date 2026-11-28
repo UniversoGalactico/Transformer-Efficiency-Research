@@ -1,5 +1,5 @@
 # Publication status
 
-The bounded research archive is ready for private GitHub staging. The owner selected Apache-2.0 for eligible new code and documentation on 2026-11-28. The standard license text is included. This is not a certification of non-infringement. No rights over historical model code, datasets, weights, logs, private audits, dependent projects or referenced third-party materials are granted.
+On 2026-11-28 the owner, UniversoGalactico, confirmed rights and permissions to disclose the bounded archive, authorized public distribution under Apache-2.0, and approved pseudonymous attribution. The license applies only to rights actually held by the licensor in eligible new code and documentation. This owner attestation is not an independent legal certification, including of applicable AI-provider terms.
 
-Before public release: confirm authority to disclose and license the exact archive, applicable provider terms and attribution, authorize publication explicitly, and verify the remote files, commit metadata and CI. The historical implementation requires separate clearance.
+Historical model code, datasets, weights, logs, private audits, dependent projects and referenced third-party materials remain excluded and require separate clearance. The repository is authorized for public release; GitHub visibility and any release tag are separate operational steps.

@@ -57,6 +57,6 @@ The failed case reproduces the previously recorded instability of the original `
 - AG07: eight original unit tests passed, including exact gradient and variance decomposition on small examples. This does not establish faster learning on realistic workloads.
 - AG08: four historical token deduplication configurations passed, with identical logits and relative gradient error below 4e-8. No throughput or memory claim is inferred from this test.
 
-## Remaining publication blocker
+## Publication scope
 
-No historical code, private dependency, model weights, data, or private patch is part of the public candidate. Standalone arithmetic checks added in the third audit do not change that boundary. Apache-2.0 was subsequently selected by the owner. Public release still requires approval of the exact content, attribution, entitlement and applicable provider terms. This review is not professional legal advice.
+No historical code, private dependency, model weights, data, or private patch is part of the public candidate. Standalone arithmetic checks added in the third audit do not change that boundary. The owner subsequently confirmed rights and permissions, approved pseudonymous attribution and authorized Apache-2.0 distribution of the bounded archive. This is not independent verification of rights or provider terms. This review is not professional legal advice.

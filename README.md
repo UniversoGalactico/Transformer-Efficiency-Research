@@ -2,7 +2,7 @@
 
 **Project status: Research prototype — development temporarily paused.**
 
-**Publication status: research archive with runnable mathematical checks; Apache-2.0 selected; ready for private staging.**
+**Publication status: research archive with runnable mathematical checks; authorized for public distribution under Apache-2.0.**
 
 TER studies the cost of attention, feed-forward blocks, training and autoregressive inference. Dense attention compares token pairs, feed-forward blocks perform large matrix operations, and inference retains key/value (KV) tensors. Reducing any one of these costs does not guarantee better wall-clock time or prediction quality.
 
@@ -34,16 +34,16 @@ python tools/validate_registry.py
 python -m unittest discover -s tests -v
 ```
 
-These commands check the archive, not a language model. Run `python examples/reference_checks.py` to reproduce three standalone arithmetic checks (728 cases). See [public reference checks](docs/PUBLIC_REFERENCE_CHECKS.md). The original compatibility experiment is summarized separately and cannot be rerun using this candidate alone. Future contributions are welcome after release, but active maintenance is not guaranteed. AI tools assisted the original research and this documentation; human authorship and rights are not presumed.
+These commands check the archive, not a language model. Run `python examples/reference_checks.py` to reproduce three standalone arithmetic checks (728 cases). See [public reference checks](docs/PUBLIC_REFERENCE_CHECKS.md). The original compatibility experiment is summarized separately and cannot be rerun using this archive alone. Research feedback is welcome, but active maintenance is not guaranteed. AI tools assisted the original research and this documentation; human authorship and rights are not presumed.
 
 ## Introducción en español
 
-TER explora cómo disminuir los costes de entrenamiento e inferencia de Transformers sin confundir ahorro de memoria con mejora de calidad. Esta edición candidata incluye comprobaciones matemáticas ejecutables y conserva una síntesis de las diez líneas, sus límites y resultados negativos. El código histórico, los pesos y los datos no se incluyen hasta acreditar permisos. No demuestra superioridad general. El desarrollo está temporalmente suspendido.
+TER explora cómo disminuir los costes de entrenamiento e inferencia de Transformers sin confundir ahorro de memoria con mejora de calidad. Esta edición de investigación incluye comprobaciones matemáticas ejecutables y conserva una síntesis de las diez líneas, sus límites y resultados negativos. El código histórico, los pesos y los datos no se incluyen hasta acreditar permisos. No demuestra superioridad general. El desarrollo está temporalmente suspendido.
 
 ## Licensing
 
-The project owner approved Apache-2.0 for eligible new code and documentation; see [LICENSE](LICENSE). Public release is pending entitlement, disclosure authorization and remote checks. No rights over excluded historical software, data, weights or third-party material are granted. See [legal status](legal/PUBLICATION_STATUS.md).
+The owner, UniversoGalactico, authorized public distribution of eligible new code and documentation under Apache-2.0; see [LICENSE](LICENSE). This grant covers only rights actually held by the licensor. No rights over excluded historical software, data, weights or third-party material are granted. See [legal status](legal/PUBLICATION_STATUS.md).
 
 ## Second audit
 
-See [the second audit](docs/SECOND_AUDIT.md) for selected historical metric cross-checks, 3,086 original-code synthetic configurations, three newly reproduced boundary failures, a known numerical counterexample, private-patch regression, additional workstream suites, and the isolated attention rerun. The candidate contains historical summaries and newly written reference checks; the historical source and proposed fixes remain private.
+See [the second audit](docs/SECOND_AUDIT.md) for selected historical metric cross-checks, 3,086 original-code synthetic configurations, three newly reproduced boundary failures, a known numerical counterexample, private-patch regression, additional workstream suites, and the isolated attention rerun. The archive contains historical summaries and newly written reference checks; the historical source and proposed fixes remain private.

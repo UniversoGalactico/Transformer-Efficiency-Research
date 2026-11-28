@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "TER",
-  "status": "candidate; development temporarily paused",
+  "status": "authorized research archive; development temporarily paused",
   "registries": [
     "CLAIMS_REGISTRY.json",
     "EXPERIMENT_REGISTRY.json",

@@ -1,7 +1,9 @@
 cff-version: 1.2.0
-message: "Cite the archived project; this candidate is not a released paper or a claim of human authorship."
+message: "Cite this exploratory research archive; it is not a peer-reviewed paper or a claim of exclusively human authorship."
 title: "Transformer Efficiency Research"
 type: software
 version: "1.0.0-research"
 authors:
-  - name: "Transformer Efficiency Research project (collective attribution pending owner approval)"
+  - name: "UniversoGalactico"
+repository-code: "https://github.com/UniversoGalactico/Transformer-Efficiency-Research"
+license: Apache-2.0

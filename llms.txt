@@ -1,6 +1,6 @@
 # Transformer Efficiency Research
 
-> Paused research prototype, research archive candidate with standalone mathematical checks. No claim of general superiority.
+> Paused research prototype, research archive with standalone mathematical checks. No claim of general superiority.
 
 - [README](README.md): scope and limitations
 - [Knowledge index](KNOWLEDGE_INDEX.json): entry point

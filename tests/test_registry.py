@@ -53,7 +53,7 @@ class RegistryTests(unittest.TestCase):
         self.mutate('EXPERIMENT_REGISTRY.json', lambda o: o['experiments'][0].update(external_independent_replication=True))
 
     def test_fake_release_clearance(self):
-        self.mutate('legal/PUBLICATION_CLEARANCE.json', lambda o: o.update(owner_approval=True))
+        self.mutate('legal/PUBLICATION_CLEARANCE.json', lambda o: o.update(owner_approval=False))
 
     def test_duplicate_variant(self):
         self.mutate('results/compatibility_audit.json', lambda o: o['variants'].__setitem__(1,o['variants'][0]))
@@ -91,7 +91,7 @@ class RegistryTests(unittest.TestCase):
         self.mutate('CLAIMS_REGISTRY.json', lambda o: o['claims'][10].update(status='INDEPENDENTLY_REPRODUCED'))
 
     def test_fake_granted_license(self):
-        self.mutate('legal/PUBLICATION_CLEARANCE.json', lambda o: o.update(license_granted=True))
+        self.mutate('legal/PUBLICATION_CLEARANCE.json', lambda o: o.update(license_granted=False))
 
     def test_unapproved_license_selection(self):
         self.mutate('legal/PUBLICATION_CLEARANCE.json', lambda o: o.update(license_approved=False))
@@ -120,3 +120,9 @@ class RegistryTests(unittest.TestCase):
 
     def test_negative_status_mismatch(self):
         self.mutate('NEGATIVE_RESULTS.json', lambda o: o['negative_results'][0].update(status='INCONCLUSIVE'))
+
+    def test_missing_rights_attestation(self):
+        self.mutate('legal/PUBLICATION_CLEARANCE.json', lambda o: o.update(owner_rights_attested=False))
+
+    def test_unapproved_attribution(self):
+        self.mutate('legal/PUBLICATION_CLEARANCE.json', lambda o: o.update(attribution='unapproved'))
