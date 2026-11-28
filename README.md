@@ -34,7 +34,7 @@ python tools/validate_registry.py
 python -m unittest discover -s tests -v
 ```
 
-These commands check the archive, not a language model. Run `python examples/reference_checks.py` to reproduce three independent arithmetic checks (728 cases). See [public reference checks](docs/PUBLIC_REFERENCE_CHECKS.md). The original compatibility experiment is summarized separately and cannot be rerun using this candidate alone. Future contributions are welcome after release, but active maintenance is not guaranteed. AI tools assisted the original research and this documentation; human authorship and rights are not presumed.
+These commands check the archive, not a language model. Run `python examples/reference_checks.py` to reproduce three standalone arithmetic checks (728 cases). See [public reference checks](docs/PUBLIC_REFERENCE_CHECKS.md). The original compatibility experiment is summarized separately and cannot be rerun using this candidate alone. Future contributions are welcome after release, but active maintenance is not guaranteed. AI tools assisted the original research and this documentation; human authorship and rights are not presumed.
 
 ## Introducción en español
 

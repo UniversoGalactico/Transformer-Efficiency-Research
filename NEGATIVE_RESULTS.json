@@ -65,19 +65,19 @@
       "id": "TER-AG10-N002",
       "claim_id": "TER-AG10-C002",
       "description": "Contiguous caller-owned prefix tensors alias stored cache. Mutating caller inputs changes output; original documents trusted immutable input precondition. Private proposed fix clones inputs.",
-      "status": "INDEPENDENTLY_REPRODUCED"
+      "status": "PRELIMINARY"
     },
     {
       "id": "TER-AG10-N003",
       "claim_id": "TER-AG10-C003",
       "description": "Appending suffixes with incompatible dtype silently casts. Private proposed fix rejects dtype/device mismatch.",
-      "status": "INDEPENDENTLY_REPRODUCED"
+      "status": "PRELIMINARY"
     },
     {
       "id": "TER-AG09-N004",
       "claim_id": "TER-AG09-C004",
       "description": "Chunked loss silently accepts labels outside vocabulary. Private proposed fix validates labels, chunk size and shapes.",
-      "status": "INDEPENDENTLY_REPRODUCED"
+      "status": "PRELIMINARY"
     }
   ]
 }

@@ -41,6 +41,7 @@ def validate(root=ROOT):
         exp=e[row['experiment_id']];require(exp['claim_id']==cid and exp['id'].rsplit('-',1)[0]==prefix,'Broken reciprocal experiment link: '+cid)
         if row['negative_id'] is not None:
             neg=n[row['negative_id']];require(neg['claim_id']==cid and neg['id'].rsplit('-',1)[0]==prefix and neg['status'] in STATUSES,'Broken negative link: '+cid)
+            require(neg['status']==row['status'],'Inconsistent negative evidence status: '+neg['id'])
         require(type(exp['independent_reproduction']) is bool and exp['independent_reproduction']==(row['status']=='INDEPENDENTLY_REPRODUCED'),'Inconsistent reproduction status: '+cid)
         require(exp.get('external_independent_replication',False) is False and row['status'] != 'INDEPENDENTLY_REPRODUCED','External replication is not evidenced in this candidate')
         require(type(exp.get('same_auditor_reproduction',False)) is bool,'Invalid same-auditor reproduction flag')

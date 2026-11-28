@@ -16,3 +16,8 @@
 ### Third audit (unreleased)
 - Add standalone reference checks and their public results.
 - Reserve independent replication labels for externally reproduced findings.
+
+### Evidence-label consistency correction (unreleased)
+- Align three negative-result records with their preliminary claims and same-auditor evidence.
+- Enforce claim/negative evidence-status consistency and test the three previously mislabeled records.
+- List all negative observations in the human-readable documentation. No scientific measurements changed.

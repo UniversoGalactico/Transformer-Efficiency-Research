@@ -109,3 +109,14 @@ class RegistryTests(unittest.TestCase):
             if line.startswith('| [TER-'):
                 claim = line.split(']')[0].removeprefix('| [')
                 self.assertEqual(line.split('|')[-2].strip(), labels[claim])
+
+    def test_negative_status_matches_claim(self):
+        # Each prior same-auditor finding must reject an external replication label.
+        for negative_id in ('TER-AG10-N002', 'TER-AG10-N003', 'TER-AG09-N004'):
+            with self.subTest(negative_id=negative_id):
+                self.mutate('NEGATIVE_RESULTS.json', lambda o: next(
+                    row for row in o['negative_results'] if row['id']==negative_id
+                ).update(status='INDEPENDENTLY_REPRODUCED'))
+
+    def test_negative_status_mismatch(self):
+        self.mutate('NEGATIVE_RESULTS.json', lambda o: o['negative_results'][0].update(status='INCONCLUSIVE'))

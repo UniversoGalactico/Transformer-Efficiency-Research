@@ -20,7 +20,7 @@
 - TER-AG10-C003 → TER-AG10-E003 → TER-AG10-N003: append dtype boundary.
 - TER-AG09-C004 → TER-AG09-E004 → TER-AG09-N004: invalid target labels.
 
-All reference [second audit](docs/SECOND_AUDIT.md).
+All three are `PRELIMINARY` (same-auditor reruns, not external replication). See [second audit](docs/SECOND_AUDIT.md).
 
 ## Runnable standalone reference checks
 
